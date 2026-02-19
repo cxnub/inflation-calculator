@@ -18,8 +18,9 @@ A simple HTML/CSS/JavaScript website that calculates and visualizes how inflatio
 - `script.js` - JavaScript logic for API calls, calculations, and charting
 
 ## How to Use
+1. Go to https://cxnub.github.io/inflation-calculator/
 
-1. **Local Server (Recommended)**:
+2. **Local Server (Recommended)**:
    ```bash
    # Navigate to the project directory
    cd inflation-calculator
@@ -33,7 +34,7 @@ A simple HTML/CSS/JavaScript website that calculates and visualizes how inflatio
    
    Then open your browser to `http://localhost:8000`
 
-2. **Direct File Opening**: 
+3. **Direct File Opening**: 
    You can try opening `index.html` directly in your browser.
 ## Using the Calculator
 
