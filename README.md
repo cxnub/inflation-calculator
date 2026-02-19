@@ -1,4 +1,4 @@
-# Singapore Inflation Calculator Website
+# [Singapore Inflation Calculator Website](https://cxnub.github.io/inflation-calculator/)
 
 A simple HTML/CSS/JavaScript website that calculates and visualizes how inflation affects the purchasing power of money over time in Singapore, using official data from Singapore's Department of Statistics (SingStat).
 
